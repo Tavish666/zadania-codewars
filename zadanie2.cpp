@@ -1,9 +1,9 @@
 #include <vector>
 
-int main(){
-int positive_sum(const std::vector <int> [1,2,3,4,5]);
-
-std::cout << positive_sum;
-
-return 0;
+int positive_sum (const std::vector<int> &arr){
+  int sum = 0;
+    for (int i = 0; i < arr.size(); i++) {
+      if (arr[i] > 0) sum += arr[i];
+    }
+  return sum;
 }
