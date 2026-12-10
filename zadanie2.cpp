@@ -1,9 +1,8 @@
 #include <vector>
 
-int positive_sum (const std::vector<int> &arr){
-  int sum = 0;
-    for (int i = 0; i < arr.size(); i++) {
-      if (arr[i] > 0) sum += arr[i];
-    }
-  return sum;
+int arrayPlusArray(std::vector<int> a, std::vector<int> b) {
+    int total = 0;
+    for( int i : a ) total += i;
+    for( int i : b ) total += i;
+    return total;
 }
