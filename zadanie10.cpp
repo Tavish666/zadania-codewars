@@ -1,7 +1,11 @@
 #include <vector>
-#include <numeric>
 
-bool betterThanAverage(std::vector<int> classPoints, int yourPoints) {
-    int sum = std::accumulate(classPoints.begin(), classPoints.end(), 0);
-    return yourPoints > (sum / static_cast<int>(classPoints.size()));
+bool betterThanAverage(std::vector<int> arr, int p) {
+  int sum =0;
+  for(auto i:arr)
+    sum+=i;
+  
+  int avg = sum/arr.size();
+  
+  return p > avg ? true:false;
 }
