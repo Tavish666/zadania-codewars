@@ -1,3 +1,4 @@
+// https://www.codewars.com/kata/5672a98bdbdd995fad00000f
 #include <string>
 
 std::string rps(const std::string& p1, const std::string& p2)

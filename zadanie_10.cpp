@@ -1,3 +1,4 @@
+// https://www.codewars.com/kata/5601409514fc93442500010b
 #include <vector>
 
 bool betterThanAverage(std::vector<int> arr, int p) {
